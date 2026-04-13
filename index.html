@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>杰伦歌词 · Jay Chou Lyrics</title>
+  <meta name="description" content="周杰伦歌词浏览器 - 收录专辑歌词、作曲、填词、编曲信息" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Sidebar -->
+    <aside id="sidebar">
+      <header class="sidebar-header">
+        <h1 class="logo">杰伦歌词</h1>
+        <p class="logo-sub">Jay Chou Lyrics</p>
+      </header>
+      <div class="search-box">
+        <input type="text" id="search" placeholder="搜索歌曲..." autocomplete="off" />
+      </div>
+      <nav id="album-list"></nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main id="main">
+      <!-- Welcome screen -->
+      <div id="welcome" class="welcome">
+        <div class="welcome-inner">
+          <div class="welcome-icon">词</div>
+          <h2>欢迎来到杰伦歌词</h2>
+          <p>从左侧选择专辑和歌曲，开始浏览歌词</p>
+          <div class="welcome-stats">
+            <span id="stat-albums">0 张专辑</span>
+            <span class="dot">·</span>
+            <span id="stat-songs">0 首歌曲</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lyric view -->
+      <div id="lyric-view" class="lyric-view hidden">
+        <div class="lyric-header">
+          <div class="lyric-album-badge" id="lyric-album-badge"></div>
+          <h2 class="lyric-title" id="lyric-title"></h2>
+          <div class="lyric-meta">
+            <div class="meta-item">
+              <span class="meta-label">作曲</span>
+              <span class="meta-value" id="meta-composer"></span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">填词</span>
+              <span class="meta-value" id="meta-lyricist"></span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">编曲</span>
+              <span class="meta-value" id="meta-arranger"></span>
+            </div>
+          </div>
+        </div>
+        <div class="lyric-body" id="lyric-body"></div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Mobile menu toggle -->
+  <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <script type="module" src="/main.js"></script>
+</body>
+</html>

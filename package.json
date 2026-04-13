@@ -1,0 +1,14 @@
+{
+  "name": "jay-lyrics",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Jay Chou Lyric Viewer - 周杰伦歌词浏览器",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
